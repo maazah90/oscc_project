@@ -11,7 +11,8 @@ analysis code for the study:
 **"Distinct Mutational Landscapes and Increased Actionable Alterations 
 in Pakistani Oral Squamous Cell Carcinoma"**
 
-Maazah Muhammad Ali, Ziauddin University, Karachi, Pakistan
+Maazah Muhammad Ali, Ambrina Khatoon, 
+Ziauddin University, Karachi, Pakistan
 
 
 ---
