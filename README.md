@@ -13,7 +13,6 @@ in Pakistani Oral Squamous Cell Carcinoma"**
 
 Maazah Muhammad Ali, Ziauddin University, Karachi, Pakistan
 
-> Preprint available at: [bioRxiv link — add when posted]
 
 ---
 
@@ -128,7 +127,7 @@ All figures are saved to `FIGURES/` directory.
 
 Note: All comparative analyses were performed at the gene level 
 and are not affected by this reference genome difference. 
-See manuscript Limitations section for full discussion.
+See Limitations section for full discussion.
 
 ---
 
@@ -145,10 +144,7 @@ https://storage.googleapis.com/gatk-best-practices/somatic-hg38/
 ## Citation
 
 If you use these scripts or data in your research, please cite:
-
-> Ali, M.M. Distinct Mutational Landscapes and Increased Actionable 
-> Alterations in Pakistani Oral Squamous Cell Carcinoma. 
-> bioRxiv [year]. doi: [add when posted]
+Maazah Muhammad Ali, Ambrina Khatoon, Distinct mutational landscapes and increased actionable alterations in Pakistani oral squamous cell carcinoma, Gene Reports. 2027;46:102694. doi:10.1016/j.genrep.2026.102694..
 
 ---
 
@@ -156,7 +152,8 @@ If you use these scripts or data in your research, please cite:
 
 **Maazah Muhammad Ali**  
 College of Molecular Medicine  
-Ziauddin University, Karachi, Pakistan  
+Ziauddin University, Karachi, Pakistan
+maazah.m.ali@protonmail.com
 GitHub: [@maazah90](https://github.com/maazah90)
 
 ---
