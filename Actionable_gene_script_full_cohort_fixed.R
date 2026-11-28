@@ -1,6 +1,6 @@
 
 ############################################################
-# 🧬 CLINICAL TARGET VALIDATION
+# CLINICAL TARGET VALIDATION
 # Therapeutic associations, cohort comparison,
 # and gene–drug association network
 ############################################################
@@ -15,7 +15,7 @@ library(ggraph)
 library(tidygraph)
 
 ############################################################
-# 📁 OUTPUT DIRECTORY
+# OUTPUT DIRECTORY
 ############################################################
 
 output_dir <- "final_figures_directory"
@@ -27,7 +27,7 @@ dir.create(
 )
 
 ############################################################
-# 🎯 ACTIONABLE / THERAPEUTICALLY ASSOCIATED GENE SET
+# ACTIONABLE / THERAPEUTICALLY ASSOCIATED GENE SET
 ############################################################
 
 actionable_genes <- toupper(c(
@@ -41,7 +41,7 @@ actionable_genes <- toupper(c(
 ))
 
 ############################################################
-# 📊 FINAL COHORT SIZES
+# FINAL COHORT SIZES
 ############################################################
 
 # Pakistani cohort after final QC filtering:
@@ -55,7 +55,7 @@ n_tcga <- 294
 
 
 ############################################################
-# 📌 SAFE GENE CLEANING
+# SAFE GENE CLEANING
 ############################################################
 
 clean_gene <- function(x){
@@ -76,7 +76,7 @@ clean_gene <- function(x){
 
 
 ############################################################
-# 🔄 ANNOVAR → CLEAN TABLE
+# ANNOVAR → CLEAN TABLE
 ############################################################
 
 convert_annovar_to_clean <- function(file){
@@ -120,7 +120,7 @@ maf_df <- bind_rows(
 
 
 ############################################################
-# 🧬 VARIANT STANDARDISATION
+# VARIANT STANDARDISATION
 ############################################################
 
 maf_df$Variant_Classification <- case_when(
@@ -159,7 +159,7 @@ maf_df <- maf_df %>%
 
 
 ############################################################
-# 🧪 THERAPEUTIC PATHWAY / TARGET CLASS MAPPING
+# THERAPEUTIC PATHWAY / TARGET CLASS MAPPING
 ############################################################
 
 drug_targets <- list(
@@ -202,7 +202,7 @@ for (i in names(drug_targets)) {
 
 
 ############################################################
-# 📊 TABLE 1: CLINICALLY / THERAPEUTICALLY ASSOCIATED GENES
+# TABLE 1: CLINICALLY / THERAPEUTICALLY ASSOCIATED GENES
 ############################################################
 
 maf_df <- maf_df %>%
@@ -237,7 +237,7 @@ write.table(
 
 
 ############################################################
-# 🧬 SUBSET ACTIONABLE GENES FROM FULL, NOISE-FILTERED COHORT DATA
+# SUBSET ACTIONABLE GENES FROM FULL, NOISE-FILTERED COHORT DATA
 ############################################################
 
 # IMPORTANT:
@@ -296,7 +296,7 @@ message(
 
 
 ############################################################
-# 📊 PATIENT-LEVEL THERAPEUTIC ASSOCIATION
+# PATIENT-LEVEL THERAPEUTIC ASSOCIATION
 ############################################################
 
 # Patients with ≥1 actionable / therapeutically
@@ -338,7 +338,7 @@ write.table(
 
 
 ############################################################
-# 📊 ACTIONABLE / THERAPEUTICALLY ASSOCIATED GENES
+# ACTIONABLE / THERAPEUTICALLY ASSOCIATED GENES
 # BY COHORT
 ############################################################
 
@@ -372,7 +372,7 @@ write.table(
 
 
 ############################################################
-# 📊 STATISTICAL TEST
+# STATISTICAL TEST
 # THERAPEUTIC ASSOCIATION RATE
 ############################################################
 
@@ -431,7 +431,7 @@ write.table(
 
 
 ############################################################
-# 📊 FIGURE 1: PATIENTS WITH POTENTIAL THERAPEUTIC ASSOCIATIONS
+# FIGURE 1: PATIENTS WITH POTENTIAL THERAPEUTIC ASSOCIATIONS
 ############################################################
 
 # Create readable cohort labels
@@ -551,7 +551,7 @@ ggsave(
 )
 
 ############################################################
-# 🧬 THERAPEUTIC ASSOCIATION NETWORK
+# THERAPEUTIC ASSOCIATION NETWORK
 # Publication-style gene → drug network
 ############################################################
 
@@ -1470,7 +1470,7 @@ ggsave(
 )
 
 ############################################################
-# ✅ END OF CLINICAL TARGET VALIDATION
+# END OF CLINICAL TARGET VALIDATION
 ############################################################
 
 
