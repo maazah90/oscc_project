@@ -3,10 +3,18 @@ import os
 from pathlib import Path
 
 # === CONFIG ===
-PLAIN_VCF_DIR = "/media/maazah/Expansion/oscc_project/results/plain_vcfs"
-OUTDIR = "/media/maazah/Expansion/oscc_project/SigProfiler_results_GRCh38_WES"
-MIN_SIG = 1
-MAX_SIG = 3
+PLAIN_VCF_DIR = os.environ.get(
+    "PLAIN_VCF_DIR",
+    "/media/maazah/Expansion/oscc_project/results/plain_vcfs"
+)
+
+OUTDIR = os.environ.get(
+    "SIGPROFILER_OUTDIR",
+    "/media/maazah/Expansion/oscc_project/SigProfiler_results_GRCh38_WES_Pakistani_updated_final"
+)
+
+MIN_SIG = 2
+MAX_SIG = 2
 NMF_REPLICATES = 100
 EXOME = True
 GENOME_NAME = "GRCh38"
